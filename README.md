@@ -16,6 +16,32 @@
 ## 📃 Description
 This is a new way to find a place to come and call home.
 
+## ✨ Características
+
+- 🔐 Inicio de sesión, registro y verificación de perfil con Firebase Auth.
+- 🏠 Catálogo de viviendas en renta con ubicación, filtros y detalle de propiedad.
+- 📸 Publicación de propiedades con fotos en Firebase Storage, cámara y geolocalización.
+- 💬 Chat e inbox entre inquilinos y propietarios con Firestore y notificaciones FCM.
+- 👥 Navegación separada por rol: inquilino y propietario.
+- 📱 Interfaz completa en Jetpack Compose con Material 3.
+
+## 🛠️ Tecnologías
+
+- Kotlin 2.0 y Jetpack Compose.
+- Hilt para inyección de dependencias.
+- Firebase Auth, Firestore, Storage, Realtime Database y Cloud Messaging.
+- Retrofit, OkHttp y Gson; DataStore con cifrado AES/GCM.
+- CameraX, ML Kit Text Recognition, Maps Compose y Coil.
+
+## 🚀 Compilación local
+
+Requisitos: JDK 21 y Android SDK 35. Antes de compilar, sustituye `app/google-services.json` y `app/src/google-services.json` por los de tu proyecto de Firebase y configura la URL de API en `core/constants/Network.kt` si usas Retrofit.
+
+```bash
+./gradlew :app:assembleDebug
+./gradlew :app:testDebugUnitTest
+```
+
 ## 📚 Documentation
 
 - [Arquitectura, capas, Firebase y compilación](docs/ARQUITECTURA.md)
