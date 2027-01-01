@@ -1,4 +1,4 @@
-# 🏗️ Arquitectura de U_life
+# Arquitectura de U_life
 
 <div align="center">
 
@@ -12,7 +12,7 @@
 
 U_life es una aplicación Android para buscar y publicar viviendas en renta. Está construida con Kotlin, Jetpack Compose, Hilt y Firebase, y separa la aplicación en capas de presentación, dominio, datos y núcleo.
 
-## 🗺️ Flujo de capas
+## Flujo de capas
 
 ```mermaid
 flowchart LR
@@ -25,7 +25,7 @@ flowchart LR
 
 El flujo de dependencias va de presentación a dominio y de dominio a datos. Los ViewModels reciben casos de uso inyectados con Hilt y exponen estado mediante `StateFlow`.
 
-## 📂 Capas
+## Capas
 
 ```text
 app/src/main/java/mx/com/u_life/
@@ -47,7 +47,7 @@ app/src/main/java/mx/com/u_life/
     └── utils/           # Validaciones
 ```
 
-## 🧩 Módulos y responsabilidades
+## Módulos y responsabilidades
 
 - `core/constants`: colecciones de Firestore (`Users`, `Rentas`, `Messages`, `Chats`, `ComCatPropertyType`), campos de rentas, ruta de fotos en Storage, preferencias y configuración de Retrofit.
 - `core/di`: `AppModule` registra casos de uso; `NetworkModule` provee Gson, OkHttp, Retrofit y clientes de Firebase. La URL base de Retrofit está en `Network.BASE_URL` y es un marcador (`https://api.example.com/`), con timeouts de 60 segundos para conexión, lectura y escritura.
@@ -56,7 +56,7 @@ app/src/main/java/mx/com/u_life/
 - `domain/models`: modelos `data class`, `sealed class Response` con estados `Success`, `Error`, `Loading` e `Idle`, y modelos temporales para formularios.
 - `presentation`: pantallas agrupadas por rol, navegación con rutas enum, componentes reutilizables y validaciones centralizadas.
 
-## 🧭 Roles y navegación
+## Roles y navegación
 
 Las rutas están definidas en `presentation/enums/Routes.kt`: `HOME`, `CHAT`, `INBOX`, `PROFILE`, `LOGIN`, `SIGN_UP` y `VERIFY_PROFILE`.
 
@@ -66,14 +66,14 @@ Las rutas están definidas en `presentation/enums/Routes.kt`: `HOME`, `CHAT`, `I
 - La barra inferior usa `launchSingleTop` y `restoreState` para no duplicar destinos y muestra badges cuando corresponde.
 - `MainActivity` usa `MainScreen` y `MainScreenViewModel` para decidir el flujo inicial; el `SplashScreen` espera a que la carga inicial termine.
 
-## 🧠 Estado y formularios
+## Estado y formularios
 
 - Los formularios usan eventos sellados (`LoginFormEvent`, `AddPropertyFormEvent`) procesados en un único `onEvent`.
 - Las llamadas remotas devuelven `Response<T>`; la UI hace un `when` exhaustivo sobre carga, éxito, error e inactivo.
 - `Validations` centraliza reglas de correo, contraseña, CURP, clave de elector, precio mínimo, imágenes y ubicación.
 - Los componentes de UI reciben textos e iconos por recursos (`@StringRes`, `@DrawableRes`) y tienen `@Preview`.
 
-## 🔐 Datos y seguridad
+## Datos y seguridad
 
 - Firestore almacena usuarios, rentas, chats y mensajes; Firebase Storage guarda fotos en `Photos`.
 - Firebase Auth gestiona el inicio y cierre de sesión; `MainScreenViewModel` observa el estado de autenticación.
@@ -83,7 +83,7 @@ Las rutas están definidas en `presentation/enums/Routes.kt`: `HOME`, `CHAT`, `I
 - El manifest declara internet, ubicación, cámara y notificaciones. La cámara se marca como hardware opcional.
 - Las reglas de backup y extracción de datos están declaradas en `res/xml`.
 
-## ⚙️ Configuración
+## Configuración
 
 El proyecto usa `google-services.json` para Firebase y `compileSdk 35`, `minSdk 26` y `targetSdk 35` en `app/build.gradle.kts`. El version catalog está en `gradle/libs.versions.toml`.
 
@@ -97,7 +97,7 @@ Antes de compilar con un proyecto propio:
 
 Los archivos de configuración incluidos en el repositorio son de ejemplo; no reutilices claves ni proyectos ajenos en producción.
 
-## 🛠️ Tecnologías principales
+## Tecnologías principales
 
 - Kotlin 2.0, Jetpack Compose y Material 3.
 - Hilt 2.51 y Hilt Work para inyección de dependencias.
@@ -107,7 +107,7 @@ Los archivos de configuración incluidos en el repositorio son de ejemplo; no re
 - CameraX, ML Kit Text Recognition, Maps Compose, Play Services Location, Coil y Splash Screen.
 - Volley y osmdroid figuran en las dependencias; el flujo visible usa Retrofit y Maps Compose.
 
-## 🚀 Compilación y CI
+## Compilación y CI
 
 Requisitos: JDK 21 y Android SDK con el nivel de compilación 35.
 
@@ -125,7 +125,7 @@ Pruebas presentes:
 
 No hay una suite de negocio en el repositorio.
 
-## 📌 Alcance y limitaciones
+## Alcance y limitaciones
 
 - El enlace de descarga en Google Play está marcado como "under construction".
 - La URL base de Retrofit es un marcador y parte de la app depende de Firebase.

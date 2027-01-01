@@ -16,7 +16,7 @@
 ## 📃 Description
 This is a new way to find a place to come and call home.
 
-## ✨ Características
+## Características
 
 - 🔐 Inicio de sesión, registro y verificación de perfil con Firebase Auth.
 - 🏠 Catálogo de viviendas en renta con ubicación, filtros y detalle de propiedad.
@@ -25,7 +25,7 @@ This is a new way to find a place to come and call home.
 - 👥 Navegación separada por rol: inquilino y propietario.
 - 📱 Interfaz completa en Jetpack Compose con Material 3.
 
-## 🛠️ Tecnologías
+## Tecnologías
 
 - Kotlin 2.0 y Jetpack Compose.
 - Hilt para inyección de dependencias.
@@ -33,7 +33,7 @@ This is a new way to find a place to come and call home.
 - Retrofit, OkHttp y Gson; DataStore con cifrado AES/GCM.
 - CameraX, ML Kit Text Recognition, Maps Compose y Coil.
 
-## 🚀 Compilación local
+## Compilación local
 
 Requisitos: JDK 21 y Android SDK 35. Antes de compilar, sustituye `app/google-services.json` y `app/src/google-services.json` por los de tu proyecto de Firebase y configura la URL de API en `core/constants/Network.kt` si usas Retrofit.
 
