@@ -3,8 +3,6 @@
 
 <img width="" src="logo_app.png"  width=300 height=300  align="center">
 
-
-
 # U-life
 
 </div>
@@ -13,17 +11,17 @@
 <i>"Moving house will never be difficult again"</i>
 </h3>
 
-## 📃 Description
+## Description
 This is a new way to find a place to come and call home.
 
 ## Características
 
-- 🔐 Inicio de sesión, registro y verificación de perfil con Firebase Auth.
-- 🏠 Catálogo de viviendas en renta con ubicación, filtros y detalle de propiedad.
-- 📸 Publicación de propiedades con fotos en Firebase Storage, cámara y geolocalización.
-- 💬 Chat e inbox entre inquilinos y propietarios con Firestore y notificaciones FCM.
-- 👥 Navegación separada por rol: inquilino y propietario.
-- 📱 Interfaz completa en Jetpack Compose con Material 3.
+- Inicio de sesión, registro y verificación de perfil con Firebase Auth.
+- Catálogo de viviendas en renta con ubicación, filtros y detalle de propiedad.
+- Publicación de propiedades con fotos en Firebase Storage, cámara y geolocalización.
+- Chat e inbox entre inquilinos y propietarios con Firestore y notificaciones FCM.
+- Navegación separada por rol: inquilino y propietario.
+- Interfaz completa en Jetpack Compose con Material 3.
 
 ## Tecnologías
 
@@ -42,12 +40,11 @@ Requisitos: JDK 21 y Android SDK 35. Antes de compilar, sustituye `app/google-se
 ./gradlew :app:testDebugUnitTest
 ```
 
-## 📚 Documentation
+## Documentation
 
 - [Arquitectura, capas, Firebase y compilación](docs/ARQUITECTURA.md)
 
-
-## 📱 App Image
+## App Image
  under construction :p
 <div align="center">
 <div>
@@ -63,22 +60,20 @@ Requisitos: JDK 21 y Android SDK 35. Antes de compilar, sustituye `app/google-se
 </div>
 </div>
 
-## 📲 Installation
+## Installation
 
 1. **Download by :** [under construction](play.google.com)
 
-
-## 👥 Authors
+## Authors
 
 - Leader & Developer: [Brandon Fuentes](https://github.com/BrandonFnts)
 - Developer & UX/UI : [Lenn Monroy](https://github.com/ReiLennux)
-
 
 ---
 
 Thank you for your interest in our project!
 
-## 🛠 Technologies used for the development of the application
+## Technologies used for the development of the application
 
 <p align="left">
     <img src="https://img.shields.io/badge/Kotlin-282C34?logo=kotlin" alt="Kotlin logo" title="Kotlin" height="25" />
@@ -89,6 +84,4 @@ Thank you for your interest in our project!
     <img src="https://img.shields.io/badge/Material Design-282C34?logo=materialdesign" alt="Material Design logo" title="Material Design" height="25" />
     <img src="https://img.shields.io/badge/Made with love-282C34?logo=undertale" alt="JavaScript logo" title="JavaScript" height="25" />
 </p>
-
-
 
