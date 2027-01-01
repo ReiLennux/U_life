@@ -16,6 +16,10 @@
 ## 📃 Description
 This is a new way to find a place to come and call home.
 
+## 📚 Documentation
+
+- [Arquitectura, capas, Firebase y compilación](docs/ARQUITECTURA.md)
+
 
 ## 📱 App Image
  under construction :p
